@@ -1,0 +1,16 @@
+# CodeAlpha_SecureCodingReview
+#
+# This project intentionally uses ONLY the Python standard library so
+# that it is easy to run, review, and grade with no setup friction.
+#
+# Standard library modules used (no installation required):
+#   sqlite3   - lightweight database used by both apps
+#   hashlib   - password hashing (secure_app.py)
+#   secrets   - cryptographically secure tokens & comparisons (secure_app.py)
+#   logging   - security event logging (secure_app.py)
+#   os, re    - file path handling and input validation
+#
+# Python 3.11+ is required. There is nothing to install via pip.
+#
+# Optional (only if you want to extend the project further):
+# bcrypt==4.1.2        # stronger password hashing alternative to hashlib
